@@ -230,7 +230,7 @@
     demo.hidden = !steps.length;
     if (steps.length) {
       demo.innerHTML = `${BBK.icon('info', 18)}<p>Mode demo: mainkan langkah ${isBuyer ? 'penjual' : 'pembeli'} berikutnya.</p>
-        ${steps.map(([to, label]) => `<button type="button" class="link-btn" data-act="demo" data-to="${to}">${esc(label)} →</button>`).join('')}`;
+        ${steps.map(([to, label]) => `<button type="button" class="demo-btn" data-act="demo" data-to="${to}">${esc(label)}&nbsp;→</button>`).join('')}`;
     }
   }
 
