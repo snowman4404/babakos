@@ -31,6 +31,7 @@
   --amber-ink: #8a5a12;
   --amber-line: #cdab74;
   --amber-bg: #fffbeb;          /* countdown */
+  --amber-soft: #fff3d6;        /* demo button hover */
   --blue-bg: #eef2ff;           /* "Siap COD" header, payment panel */
   --blue-ink: #1e3a8a;
   --red: #dc2626;
@@ -415,6 +416,55 @@ button {
 .link-btn:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Demo box: holds every "Mode demo" shortcut (Lacak, Masuk, Jual). */
+.demo-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--r);
+  background: var(--amber-bg);
+  box-shadow: inset 0 0 0 1px #f3e2bf;
+  color: var(--amber-ink);
+  font-size: var(--fs-body);
+  line-height: 20px;
+}
+
+/* The explanation takes the first row next to the 18px icon; demo buttons go below it. */
+.demo-box p {
+  flex: 1 1 calc(100% - 28px);
+}
+
+/* Demo shortcut inside a .demo-box: a real button, amber so it never reads as an app action.
+   Two buttons share a row on wide screens and stack on phones. */
+.demo-btn {
+  display: inline-flex;
+  flex: 1 1 200px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--amber-line);
+  border-radius: var(--r);
+  background: var(--white);
+  color: var(--amber-ink);
+  font-size: var(--fs-body);
+  line-height: 20px;
+  font-weight: 700;
+  text-align: center;
+  transition: background-color 0.15s, transform 0.1s;
+}
+
+.demo-btn:hover {
+  background: var(--amber-soft);
+}
+
+.demo-btn:active {
+  transform: scale(0.98);
 }
 
 /* "Lihat detail →" */
@@ -2743,28 +2793,6 @@ body.has-actionbar {
   color: var(--maroon);
 }
 
-.demo-box {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 8px 10px;
-  padding: 12px 14px;
-  border-radius: var(--r);
-  background: var(--amber-bg);
-  box-shadow: inset 0 0 0 1px #f3e2bf;
-  color: var(--amber-ink);
-  font-size: var(--fs-caption);
-  line-height: 18px;
-}
-
-.demo-box p {
-  flex: 1 1 200px;
-}
-
-.demo-box .link-btn {
-  font-size: var(--fs-caption);
-}
-
 /* Two-step indicator */
 .auth-steps {
   display: flex;
@@ -3950,15 +3978,6 @@ button.map-pin {
   flex: 1 1 100%;
 }
 
-.track-demo {
-  align-items: center;
-}
-
-.track-demo .link-btn {
-  font-size: var(--fs-caption);
-  color: var(--amber-ink);
-}
-
 .when-list,
 .where-list {
   display: grid;
@@ -4406,11 +4425,8 @@ button.map-pin {
   color: var(--green-ink);
 }
 
-.sell-sample {
-  justify-content: center;
-  width: 100%;
+.sell-demo {
   margin-top: 12px;
-  font-size: var(--fs-caption);
 }
 
 /* ---------- profil (profil.html) ---------- */

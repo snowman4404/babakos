@@ -63,7 +63,8 @@ and now tokens in `css/style.css`:
 | `--peach` | `#F7E2C3` | "Pesanan Baru" band, own chat bubble |
 | `--blue-bg` | `#EEF2FF` | "Siap COD" band, payment panel |
 | `--red-bg` | `#FEE2E2` | "Tolak Pesanan" button |
-| `--amber-bg` / `--amber-line` | `#FFFBEB` / `#CDAB74` | countdown box |
+| `--amber-bg` / `--amber-line` | `#FFFBEB` / `#CDAB74` | countdown box, demo box, demo button border |
+| `--amber-soft` | `#FFF3D6` | demo button hover (not in Figma) |
 | `--amber` | `#E6A23C` | "Diambil dari" dot, stars |
 | `--green-chip` | `#C4ECD6` | trust-score chip |
 | `--field` | `#F3F4F6` | chat input |
@@ -95,6 +96,7 @@ Price on product detail is large maroon bold (~32px). Card prices are 16px, dark
 - **Navbar**: text wordmark "BaBaKos" in maroon bold (replaces the Figma otter logo mark, see "No mascot" below) + "Beranda", "Katalog" links (14/500, secondary text); right side: location ("Lowokwaru", maroon, pin icon) or "Jelajahi barang" link, 1px divider, avatar circle (initials, maroon on Maroon/Light) + username + chevron. Search pill in the middle on Beranda/Katalog.
 - **Primary button**: maroon fill, white 16/700, 48px tall, 12px radius. **Outline button**: 1px border, maroon text ("Edit Profil", "Chat").
 - **Text action**: maroon 14/600 + arrow-right icon ("Lihat detail →").
+- **Demo box + demo button** (not in Figma): every demo shortcut sits in a `.demo-box` (amber background, info icon, "Mode demo: …" sentence at 14px) with a `.demo-btn` below it: white, 1px `--amber-line` border, amber-ink 14/700 text, 44px tall, 12px radius. A single button fills the box; two share a row on wide screens and stack on phones. Used on Lacak (play the other side's next step), Masuk ("Isi akun demo") and Jual ("Isi contoh untuk demo"). Keep it a real button: the lecturer flagged the old 12px text link as too small.
 - **Status tag**: green pill, white 14/700 text ("Selesai").
 - **Product card**: white, photo on top, thin divider, name (12–13px), price 16px, pickup point with pin icon. 6 per row on desktop.
 - **Category icons** (Beranda): 50px maroon-outlined circles with a maroon icon, maroon label below.
